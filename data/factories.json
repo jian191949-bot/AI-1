@@ -1,0 +1,91 @@
+{
+  "pipeline": [
+    { "label": "初筛工厂", "target": 100, "note": "按行业、出口市场、网站状态筛选" },
+    { "label": "深度诊断", "target": 30, "note": "记录首页、产品页、询盘入口、信任背书" },
+    { "label": "老板沟通", "target": 10, "note": "用诊断结果约 20 分钟电话" },
+    { "label": "现场演示", "target": 5, "note": "展示改造前后对比和询盘路径" },
+    { "label": "正式报价", "target": 3, "note": "给出 7 天交付包和付款节点" },
+    { "label": "明确意向", "target": 2, "note": "确认预算、负责人、启动时间" },
+    { "label": "定金成交", "target": 1, "note": "收定金后进入内容采集和搭建" }
+  ],
+  "cases": [
+    {
+      "id": "metal-parts",
+      "company": "宁波 CNC 精密加工厂",
+      "industry": "CNC Machining / OEM Metal Parts",
+      "market": "北美设备商",
+      "status": "官网像图片目录，买家无法判断加工能力",
+      "scoreBefore": 42,
+      "scoreAfter": 84,
+      "problems": [
+        "首页没有说明加工范围、材料、公差和可接图纸格式",
+        "产品页只有零件照片，缺少材料、工艺、表面处理和检测标准",
+        "RFQ 入口没有引导上传 drawing / STEP / PDF",
+        "没有设备清单、CMM 检测、PPAP/FAI 等信任信息"
+      ],
+      "improvements": [
+        "首页第一屏直接定位：Custom CNC Machining Parts for OEM Buyers",
+        "产品页按材料、精度、表面处理和应用行业重组",
+        "每个关键页面固定 Send Drawing for Quote 和 WhatsApp 入口",
+        "增加 CNC 设备、QC 流程、出口案例、FAQ 四个信任模块"
+      ],
+      "demoCopy": {
+        "headline": "Custom CNC Machining Parts Ready for RFQ",
+        "subhead": "Aluminum, stainless steel, brass and engineering plastic parts with drawing-based quotation support.",
+        "cta": "Send Drawing for Quote"
+      }
+    },
+    {
+      "id": "laser-cutting-machine",
+      "company": "济南光纤激光切割机厂",
+      "industry": "Fiber Laser Cutting Machine",
+      "market": "中东/东欧经销商",
+      "status": "机器参数堆叠很多，但缺少选型和售后信任",
+      "scoreBefore": 48,
+      "scoreAfter": 87,
+      "problems": [
+        "首页没有快速说明 1kW-30kW 机型怎么选",
+        "产品页缺少切割厚度表、核心部件品牌和样品视频",
+        "经销商最关心的安装培训、备件和远程售后没有前置",
+        "询盘表单没有收集材料、厚度、预算和目标市场"
+      ],
+      "improvements": [
+        "按功率段和应用场景重组产品入口",
+        "每个详情页展示切割厚度表、配置表、样品视频和 CE 文件",
+        "新增 Dealer Support、Installation、Spare Parts、Training 模块",
+        "询盘表单改成设备选型诊断：材料、厚度、功率、国家、预算"
+      ],
+      "demoCopy": {
+        "headline": "Fiber Laser Cutting Machines for Metal Fabricators",
+        "subhead": "Power selection, cutting samples, CE documents and dealer-ready after-sales support.",
+        "cta": "Get Machine Recommendation"
+      }
+    },
+    {
+      "id": "cnc-router",
+      "company": "山东 CNC 木工雕刻机厂",
+      "industry": "CNC Router / Woodworking Machine",
+      "market": "东南亚家具厂",
+      "status": "型号很多，但客户不知道哪台适合自己的产线",
+      "scoreBefore": 39,
+      "scoreAfter": 81,
+      "problems": [
+        "产品型号按内部编号展示，海外客户无法按应用筛选",
+        "缺少门板、橱柜、广告字、模具等应用案例",
+        "没有讲清楚主轴、台面、控制系统和售后培训差异",
+        "报价前没有收集加工材料、尺寸、日产量和电压"
+      ],
+      "improvements": [
+        "按应用建立入口：Furniture、Signage、Mold、Door Panel",
+        "产品页加入配置对比表、加工视频、样品图库",
+        "表单提前收集材料、工作台尺寸、产能、电压和预算",
+        "把安装培训、备件包、远程支持和交期讲清楚"
+      ],
+      "demoCopy": {
+        "headline": "CNC Routers Matched to Your Workshop",
+        "subhead": "Woodworking, signage and panel processing machines with configuration guidance.",
+        "cta": "Choose My CNC Router"
+      }
+    }
+  ]
+}

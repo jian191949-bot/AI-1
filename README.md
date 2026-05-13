@@ -1,15 +1,33 @@
-# ai-trader
+# 工厂官网诊断成交 Demo v2
 
-AI 外贸询盘增长助手 — 帮助中国 B2B 工厂搭建英文获客体系
+技术栈按 v2 计划压到最低：
 
-## 项目结构
+- Next.js App Router
+- Tailwind CSS
+- 静态 JSON 内容
+- Formspree 表单
+- Vercel 部署
 
+## 本地启动
+
+```bash
+cd demo-v2
+npm install
+npm run dev
 ```
-ai-trader/
-├── demo/          # Next.js Demo 原型
-├── docs/          # 项目文档
-├── assets/        # 内容资产（开发信/WhatsApp模板/报价单等）
-├── templates/     # 可复用模板（产品页/首页/About等）
-├── crm/           # 客户跟进资料
-└── README.md
+
+打开 `http://localhost:3000`。
+
+## Formspree
+
+创建 Formspree 表单后，在 Vercel 或本地 `.env.local` 设置：
+
+```bash
+NEXT_PUBLIC_FORMSPREE_ENDPOINT=https://formspree.io/f/xxxxxxx
 ```
+
+未设置时页面会使用占位地址 `https://formspree.io/f/your-form-id`。
+
+## 内容数据
+
+诊断案例和销售漏斗在 `data/factories.json`。DeepSeek 产出的内容资产包可以先转成这个结构，不需要接 AI API。
